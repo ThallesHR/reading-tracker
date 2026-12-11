@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reading Tracker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:wght@500;700&family=Instrument+Sans:wght@400;600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <header class="top">
+    <h1 id="appName"></h1>
+    <nav id="nav" aria-label="Main"></nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <p id="notice" class="banner" role="alert" tabindex="-1" hidden></p>
+    <section id="view"></section>
+  </main>
+
+  <dialog id="dlg">
+    <form id="dlgForm" novalidate>
+      <h2 id="dlgTitle"></h2>
+      <div id="dlgBody"></div>
+      <p id="dlgBanner" class="banner" role="alert" hidden></p>
+      <div class="actions">
+        <button type="button" id="dlgCancel" class="ghost"></button>
+        <button type="submit" id="dlgSave" class="primary"></button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="confirmDlg">
+    <form method="dialog">
+      <p id="confirmMsg"></p>
+      <div class="actions">
+        <button value="no" class="ghost" id="confirmNo"></button>
+        <button value="yes" class="danger" id="confirmYes"></button>
+      </div>
+    </form>
+  </dialog>
+
+  <div id="toast" role="status"></div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
