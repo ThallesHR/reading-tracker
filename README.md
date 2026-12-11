@@ -12,6 +12,7 @@ Web application that replaces the reader's Word document (*How_Books_Read_Curren
 |---|---|
 | João Victor Martins Hollanda de Oliveira | 2026.1.08.027 |
 | Thalles Henrique Gonzaga Rosa Pereira | 2024.2.08.002 |
+| João Pedro Pereira de Freitas | 2024.1.08.029 |
 
 ## Video
 
