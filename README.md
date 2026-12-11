@@ -36,7 +36,7 @@ On the **first run** the database is empty, so `src/main/resources/seed.json` is
 - **Start over with IDs from 1:** stop the application, delete the `data/` folder, and start it again.
 - **H2 console (optional):** <http://localhost:8080/h2-console>, JDBC URL `jdbc:h2:file:./data/readingtracker`, user `sa`, empty password.
 
-Java version used during development: *(fill in, e.g. 21.0.x)*.
+Java version used during development: **Java 21** (Microsoft Build of OpenJDK 21.0.13).
 
 ## Requirements checklist
 
