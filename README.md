@@ -14,7 +14,7 @@ Web application that replaces the reader's Word document (*How_Books_Read_Curren
 
 ## Video
 
-*(paste the link to the video here – YouTube unlisted or Google Drive "anyone with the link")*
+https://youtu.be/8rvppQ0GS4c
 
 ## How to run
 
