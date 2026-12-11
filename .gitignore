@@ -33,3 +33,6 @@ build/
 
 ### H2 database file (recreated on startup; delete it to start over with IDs from 1) ###
 /data/
+
+### Delivery zip ###
+*.zip
